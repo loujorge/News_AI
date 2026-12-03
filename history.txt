@@ -1,12 +1,3 @@
-https://techcrunch.com/2026/09/22/everyone-can-find-a-reason-to-dislike-data-center-construction/
-https://techcrunch.com/2026/09/22/nscales-ipo-will-test-wall-streets-appetite-for-concentrated-ai-bets-once-again/
-https://techcrunch.com/2026/09/21/the-man-who-built-apples-stores-doesnt-buy-silicon-valleys-bet-on-ai-shopping/
-https://www.therundown.ai/articles/the-pacing-era-s-first-launch-day
-https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense
-https://openai.com/index/grab-openai-ai-skills-southeast-asia
-https://openai.com/index/better-prompt-caching-for-gpt-6
-https://techcrunch.com/2026/09/23/spotify-is-giving-you-the-keys-to-its-recommendation-algorithm-with-u-s-launch-of-taste-profile/
-https://techcrunch.com/2026/09/23/ema-raises-77m-as-ai-starts-eating-into-enterprise-software-and-services/
 https://techcrunch.com/2026/09/22/were-already-fighting-yesterdays-battle-greeces-prime-minister-gets-candid-about-ai/
 https://www.therundown.ai/articles/anthropic-ai-biology-lab-makes-its-first-find
 https://www.bensbites.com/p/back-to-claude
@@ -507,3 +498,12 @@ https://deepmind.google/blog/scientific-data-curation-citation-verification-with
 https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
 https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/
 https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/
+https://www.therundown.ai/articles/amazon-the-open-weight-ai-lab
+https://www.therundown.ai/articles/spacex-and-tesla-near-4t-merger
+https://openai.com/index/the-demand-for-frontier-intelligence
+https://openai.com/business/customer-stories/leave-a-nest
+https://openai.com/index/expanding-our-salesforce-partnership
+https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
+https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
