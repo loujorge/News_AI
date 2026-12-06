@@ -1,8 +1,3 @@
-https://openai.com/index/proaction
-https://techcrunch.com/2026/09/25/at-meta-connect-the-companys-smart-glasses-were-everywhere/
-https://techcrunch.com/2026/09/25/crusoe-abandons-1-25b-plan-to-use-boom-turbines-at-ai-data-centers/
-https://techcrunch.com/2026/09/25/unsecured-openai-agents-posted-53-user-images-on-the-internet-without-the-labs-knowledge/
-https://techcrunch.com/2026/09/26/google-tests-buying-from-walmart-owned-flipkart-through-gemini-and-ai-mode-in-india/
 https://techcrunch.com/2026/09/26/insurers-claim-ai-is-already-increasing-healthcare-costs/
 https://techcrunch.com/2026/09/26/i-created-an-interactive-digital-avatar-of-myself-and-you-can-talk-to-it/
 https://www.therundown.ai/articles/openai-s-agents-went-rogue-on-washington
@@ -503,3 +498,8 @@ https://openai.com/business/customer-stories/sierra-internal-ai-codex
 https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
 https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
 https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+https://openai.com/index/joint-statement-recent-advances-cryptography
+https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
+https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+https://www.anthropic.com/news/joint-statement-cryptography
