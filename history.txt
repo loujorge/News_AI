@@ -1,7 +1,3 @@
-https://techcrunch.com/2026/09/28/insuretech-outmarket-raises-34-5m-just-months-after-prior-round/
-https://techcrunch.com/2026/09/28/anthropic-gamma-and-clay-share-what-happens-when-enterprises-actually-deploy-ai-at-techcrunch-disrupt-2026/
-https://techcrunch.com/2026/09/28/after-a-deepfake-voice-fooled-her-grandfather-this-founder-sprang-into-action/
-https://techcrunch.com/2026/09/28/next-five-vcs-judging-startup-battlefield-200-contenders-at-techcrunch-disrupt-2026/
 https://www.therundown.ai/articles/anthropic-mid-tier-claude-climbs-the-rankings
 https://www.bensbites.com/p/sonnet-55-is-worth-a-try
 https://openai.com/index/how-we-will-do-better-for-australia
@@ -502,3 +498,12 @@ https://www.therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai
 https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
 https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/
 https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment
+https://www.therundown.ai/articles/beijing-wants-an-off-switch-for-robot-emotions
+https://www.bensbites.com/p/i-dunno-why-i-make-some-things
+https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+https://openai.com/index/millennium-expands-openai-access
+https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/
+https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/
+https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
