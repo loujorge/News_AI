@@ -1,11 +1,3 @@
-https://www.therundown.ai/articles/spacex-s-15b-megarocket-finally-delivers
-https://openai.com/index/introducing-gpt-6-1-sol
-https://openai.com/index/devday-2026-recap
-https://openai.com/index/introducing-dots
-https://techcrunch.com/2026/09/30/cerebras-systems-andrew-feldman-on-whether-ai-can-keep-scaling-at-techcrunch-disrupt-2026/
-https://techcrunch.com/2026/09/30/restate-lands-20m-as-the-need-for-durable-infrastructure-increases-with-ai-agents/
-https://techcrunch.com/2026/09/30/3-days-left-to-exhibit-at-techcrunch-disrupt-2026-2/
-https://www.therundown.ai/articles/argon-aims-to-return-google-to-the-frontier
 https://www.bensbites.com/p/openai-devday-2026
 https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign
 https://openai.com/index/helping-small-businesses-put-ai-to-work
@@ -506,3 +498,13 @@ https://openai.com/index/how-much-water-and-electricity-does-ai-use
 https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/
 https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/
 https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/
+https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate
+https://openai.com/index/investing-in-san-francisco-housing
+https://openai.com/index/honoring-human-rights-defenders
+https://openai.com/policies/au-privacy-information
+https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
+https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
+https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
+https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+https://www.anthropic.com/news/risk-report-updates
