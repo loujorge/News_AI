@@ -1,13 +1,3 @@
-https://www.bensbites.com/p/openai-devday-2026
-https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign
-https://openai.com/index/helping-small-businesses-put-ai-to-work
-https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/
-https://deepmind.google/blog/introducing-synthid-bio/
-https://techcrunch.com/2026/10/01/photon-held-a-funeral-for-mobile-apps-now-it-has-4-5m-to-help-replace-them-with-agents/
-https://techcrunch.com/2026/10/01/hearing-tech-startup-legato-launches-its-ai-hearing-glasses/
-https://techcrunch.com/2026/10/01/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites/
-https://www.anthropic.com/news/barclays-scales-claude
-https://openrouter.ai/openai/gpt-6.1-sol-pro
 https://openrouter.ai/openai/gpt-6.1-sol
 https://techcrunch.com/2026/10/01/brian-chesky-interview-ai-agents-need-their-own-operating-system/
 https://techcrunch.com/2026/09/30/google-releases-gemini-4-argon-called-its-most-powerful-model-yet/
@@ -508,3 +498,13 @@ https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entire
 https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
 https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
 https://www.anthropic.com/news/risk-report-updates
+https://www.therundown.ai/articles/anthropic-s-dario-amodei-is-time-s-person-of-the-year
+https://www.therundown.ai/articles/apple-targets-2027-for-home-robot
+https://www.bensbites.com/p/ai-debates-debunked
+https://openai.com/index/introducing-gpt-6-3-astra
+https://openai.com/business/customer-stories/mozilla-firefox-security
+https://openai.com/index/reconstructing-molecular-structures-with-ai
+https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
+https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
