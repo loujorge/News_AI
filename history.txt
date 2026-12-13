@@ -1,7 +1,3 @@
-https://techcrunch.com/2026/10/02/last-24-hours-exhibit-at-techcrunch-disrupt-2026-and-reach-10000-tech-leaders/
-https://techcrunch.com/2026/10/01/musks-ai-chatbot-grok-reportedly-encouraged-trump-to-capture-venezuelas-president/
-https://www.therundown.ai/articles/apple-no-video-security-camera
-https://openai.com/index/practical-guide-building-gpt-6
 https://openai.com/index/chatham-financial
 https://techcrunch.com/2026/10/02/meta-wants-you-to-build-your-own-muse-gadget/
 https://techcrunch.com/2026/10/02/sean-parker-is-rebuilding-stability-ai-around-music/
@@ -502,3 +498,6 @@ https://www.therundown.ai/articles/nvidia-cuts-huang-salary-to-1
 https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
 https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
 https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/
+https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/
