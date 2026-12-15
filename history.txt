@@ -1,6 +1,3 @@
-https://openai.com/index/chatham-financial
-https://techcrunch.com/2026/10/02/meta-wants-you-to-build-your-own-muse-gadget/
-https://techcrunch.com/2026/10/02/sean-parker-is-rebuilding-stability-ai-around-music/
 https://techcrunch.com/2026/10/02/disrupt-2026-layoff-expo-plus-passes-available-for-75-dollars/
 https://www.anthropic.com/news/claude-frontier-academy
 https://techcrunch.com/2026/10/03/amazon-responds-to-data-center-backlash-says-it-no-longer-uses-ndas/
@@ -501,3 +498,10 @@ https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
 https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/
 https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
 https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/
+https://www.therundown.ai/articles/openai-wins-back-the-crowd
+https://openai.com/index/norad-tracks-santa-2026
+https://openai.com/index/meet-skydive
+https://openai.com/index/preserving-human-understanding
+https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
+https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
