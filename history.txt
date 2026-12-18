@@ -1,9 +1,3 @@
-https://openai.com/index/disrupting-ai-enabled-false-front-operations
-https://openai.com/index/teens-learn-and-plan
-https://openai.com/index/radisson
-https://techcrunch.com/2026/10/08/hear-from-ambrosia-energy-and-bloom-energy-execs-on-where-the-ai-infrastructure-boom-is-creating-opportunity-at-disrupt-2026/
-https://techcrunch.com/2026/10/08/5-days-to-techcrunch-disrupt-2026-dont-pay-more-at-the-door/
-https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/
 https://www.anthropic.com/news/genesis-mission-commitment
 https://openrouter.ai/anthropic/claude-haiku-5.5
 https://www.therundown.ai/articles/fired-openai-safety-researchers-hit-back
@@ -504,3 +498,9 @@ https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
 https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/
 https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/
 https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/
+https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets
+https://www.therundown.ai/articles/new-post-78cbba98e1a3148f
+https://openai.com/index/global-post-election-report
+https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
+https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
