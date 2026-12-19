@@ -1,9 +1,3 @@
-https://www.anthropic.com/news/genesis-mission-commitment
-https://openrouter.ai/anthropic/claude-haiku-5.5
-https://www.therundown.ai/articles/fired-openai-safety-researchers-hit-back
-https://www.therundown.ai/articles/meet-roger-the-bomb-squad-humanoid
-https://openai.com/index/sophos
-https://openai.com/index/oracle
 https://openai.com/index/pollo-ai
 https://techcrunch.com/2026/10/09/techcrunch-disrupt-2026-starts-in-4-days-lock-in-your-pass-savings-of-up-to-100-before-prices-rise/
 https://techcrunch.com/2026/10/08/pretend-youre-sitting-at-elizabeth-holmes-desk-on-this-weirdly-detailed-website/
@@ -504,3 +498,11 @@ https://openai.com/index/global-post-election-report
 https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
 https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
 https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
+https://www.therundown.ai/articles/tiktok-endless-scroll-costs-2b
+https://openai.com/index/human-oversight-of-ai-research
+https://openai.com/index/how-we-built-intelligent-ui
+https://openai.com/index/introducing-gpt-live-1-2
+https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
+https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+https://www.anthropic.com/news/expanding-safeguards-ai-research
