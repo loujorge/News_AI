@@ -1,7 +1,3 @@
-https://techcrunch.com/2026/10/10/all-the-ai-agents-that-can-live-in-your-text-messages/
-https://techcrunch.com/2026/10/09/anthropic-cant-reliably-control-its-ai-agents-its-cutting-off-its-internal-evals-from-the-live-internet-instead/
-https://techcrunch.com/2026/10/09/the-maker-of-non-text-ai-model-jev-valued-at-7-5b-just-weeks-after-launch/
-https://www.therundown.ai/articles/microsoft-s-jacob-andreou-on-ai-s-product-gap
 https://techcrunch.com/2026/10/11/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet/
 https://techcrunch.com/2026/10/10/microsofts-satya-nadella-says-ai-models-need-an-emergency-brake/
 https://techcrunch.com/2026/10/10/apple-discloses-deal-to-hire-team-and-license-tech-from-personalized-podcast-startup-huxe/
@@ -502,3 +498,10 @@ https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-a
 https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
 https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
 https://www.anthropic.com/news/anthropic-cyber-mission
+https://openai.com/index/voyager
+https://openai.com/index/gpt-ada-physics
+https://openai.com/index/next-generation-game-development
+https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/
+https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
+https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
+https://www.anthropic.com/news/updating-claudes-constitution
