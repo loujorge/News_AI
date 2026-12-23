@@ -1,11 +1,3 @@
-https://openrouter.ai/meta/muse-wonder
-https://www.therundown.ai/articles/meta-watermelon-ripens-into-a-frontier-model
-https://www.therundown.ai/articles/ucla-builds-a-humanoid-from-smartphone
-https://www.bensbites.com/p/zucks-wonderfull
-https://deepmind.google/blog/gemini-4-argon-for-robotics/
-https://deepmind.google/blog/introducing-gemini-4-argon/
-https://techcrunch.com/2026/10/13/techcrunch-disrupt-2026-day-1/
-https://techcrunch.com/2026/10/13/spacexsi-bundles-x-premium-grok-and-cursor-into-one-subscription/
 https://techcrunch.com/2026/10/13/the-final-disrupt-stage-lineup-three-days-of-conversations-you-wont-hear-anywhere-outside-of-techcrunch-disrupt-2026/
 https://www.therundown.ai/articles/openai-finds-a-bug-in-its-boardroom
 https://www.therundown.ai/articles/apple-goes-all-in-on-the-home
@@ -506,3 +498,8 @@ https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-so
 https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
 https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
 https://www.anthropic.com/news/piloting-a-speed-limit
+https://openai.com/index/chatgpt-financial-services-updates
+https://openai.com/index/openai-safety-cases-update
+https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
+https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
