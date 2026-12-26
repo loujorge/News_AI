@@ -1,6 +1,3 @@
-https://www.anthropic.com/news/singapore-office-opening
-https://www.therundown.ai/articles/rogue-ai-agents-sit-for-their-first-interview
-https://www.bensbites.com/p/prompt-tips-from-anthropic
 https://openai.com/index/amp-beyond-coding
 https://openai.com/index/sentinelone
 https://openai.com/index/third-moment-research
@@ -501,3 +498,4 @@ https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-hu
 https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
 https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/
 https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
