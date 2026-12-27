@@ -1,4 +1,3 @@
-https://openai.com/index/amp-beyond-coding
 https://openai.com/index/sentinelone
 https://openai.com/index/third-moment-research
 https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/
@@ -499,3 +498,6 @@ https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-
 https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/
 https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
 https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
+https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
