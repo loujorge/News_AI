@@ -1,6 +1,3 @@
-https://openai.com/index/sentinelone
-https://openai.com/index/third-moment-research
-https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/
 https://techcrunch.com/2026/10/14/figma-announces-new-features-to-define-how-agents-work-on-its-platform/
 https://techcrunch.com/2026/10/14/ricursive-intelligence-is-betting-on-ai-designed-chips-to-help-solve-the-compute-crisis/
 https://www.anthropic.com/news/2026-us-midterms
@@ -501,3 +498,7 @@ https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-th
 https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
 https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
 https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
+https://www.therundown.ai/articles/ai-s-wildest-year-rewound
+https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
