@@ -1,7 +1,3 @@
-https://techcrunch.com/2026/10/14/figma-announces-new-features-to-define-how-agents-work-on-its-platform/
-https://techcrunch.com/2026/10/14/ricursive-intelligence-is-betting-on-ai-designed-chips-to-help-solve-the-compute-crisis/
-https://www.anthropic.com/news/2026-us-midterms
-https://openai.com/index/introducing-the-rosalind-academic-plan
 https://openai.com/index/teaching-students-to-think-and-learn-through-questions
 https://openai.com/index/sullivan-cromwell
 https://deepmind.google/blog/accelerating-antimicrobial-discovery/
@@ -502,3 +498,9 @@ https://www.therundown.ai/articles/ai-s-wildest-year-rewound
 https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
 https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
 https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/
+https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs
+https://www.therundown.ai/articles/byd-challenges-tesla-s-robotaxi-dream
+https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
+https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
+https://www.anthropic.com/news/2026-us-midterms
