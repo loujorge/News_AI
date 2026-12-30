@@ -26,6 +26,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run script
+        id: report
         env:
           NEWS_API_BASE_URL: ${{ secrets.NEWS_API_BASE_URL }}
           NEWS_API_USERNAME: ${{ secrets.NEWS_API_USERNAME }}
@@ -41,15 +42,27 @@ jobs:
           git push || true
 
       - name: Upload HTML to Pages
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: '.'
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        continue-on-error: true   # Se falhar, tenta de novo abaixo
+        uses: actions/deploy-pages@v5
+
+      # O GitHub às vezes ainda não "vê" o artifact logo após o upload.
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: Retry deploy to GitHub Pages
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
 
       - name: Send Slack Notification
+        # Envia mesmo que o Pages falhe, desde que o relatório tenha sido gerado
+        if: ${{ !cancelled() && steps.report.outcome == 'success' }}
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: |
