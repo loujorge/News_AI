@@ -1,8 +1,3 @@
-https://www.anthropic.com/news/an-update-on-independent-evaluators
-https://openrouter.ai/meta/muse-spark-open
-https://openrouter.ai/nvidia/nemotron-3.5-super-vl
-https://openai.com/index/itau-generative-ai
-https://openai.com/index/stack-overflow-chatgpt-plugin
 https://openai.com/index/benefit-street-partners
 https://techcrunch.com/2026/10/16/replit-is-no-longer-working-with-anthropic-ceo-says/
 https://techcrunch.com/2026/10/16/india-becomes-the-latest-country-to-report-rogue-ai-agent-activity/
@@ -503,3 +498,7 @@ https://www.therundown.ai/articles/7-tech-stories-that-shaped-2026
 https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
 https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
 https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
+https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
+https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
+https://www.anthropic.com/news/an-update-on-independent-evaluators
