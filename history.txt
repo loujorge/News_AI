@@ -1,9 +1,3 @@
-https://openai.com/index/teaching-students-to-think-and-learn-through-questions
-https://openai.com/index/sullivan-cromwell
-https://deepmind.google/blog/accelerating-antimicrobial-discovery/
-https://techcrunch.com/2026/10/16/replits-ceo-says-the-future-of-work-is-the-self-driving-company/
-https://techcrunch.com/2026/10/15/when-it-came-to-cal-ais-viral-success-a-small-army-of-influencers-paid-off/
-https://techcrunch.com/2026/10/15/meta-launches-an-open-weight-model-that-runs-on-macs/
 https://www.anthropic.com/news/an-update-on-independent-evaluators
 https://openrouter.ai/meta/muse-spark-open
 https://openrouter.ai/nvidia/nemotron-3.5-super-vl
@@ -504,3 +498,8 @@ https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-in
 https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
 https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
 https://www.anthropic.com/news/2026-us-midterms
+https://www.therundown.ai/articles/grading-our-2026-ai-predictions
+https://www.therundown.ai/articles/7-tech-stories-that-shaped-2026
+https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
+https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
+https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
