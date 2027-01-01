@@ -1,4 +1,3 @@
-https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017
 https://techcrunch.com/2026/10/17/meta-removes-language-that-raised-scraping-and-ai-training-concerns/
 https://techcrunch.com/2026/10/17/anthropic-says-its-workforce-has-become-less-junior-and-is-spending-more-time-in-meetings/
 https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says/
@@ -499,3 +498,7 @@ https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-spee
 https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
 https://www.anthropic.com/news/an-update-on-independent-evaluators
 https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review
+https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions
+https://www.therundown.ai/articles/robotics-wild-2026-in-7-stories
+https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
